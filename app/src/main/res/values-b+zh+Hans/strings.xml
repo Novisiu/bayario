@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Simplified Chinese. language_tag also picks the language of dates and berry names. -->
+    <string name="language_tag">zh</string>
+
+    <!-- Groups -->
+    <string name="group_hours">%1$d 小时</string>
+    <string name="group_description">%1$s树果</string>
+    <string name="show_all_berries">查看全部树果（%1$d）</string>
+    <string name="hide_berries">收起树果列表</string>
+
+    <!-- Status chips (always with icon and text) -->
+    <string name="status_empty">未种植</string>
+    <string name="status_growing">生长中</string>
+    <string name="status_water_now">该浇水了</string>
+    <string name="status_urgent">紧急</string>
+    <string name="status_ready">已成熟</string>
+    <string name="status_last_hour">最后一小时</string>
+    <string name="status_withered">已枯萎</string>
+    <string name="status_state_description">状态：%1$s</string>
+
+    <!-- Empty section -->
+    <string name="empty_title">种下树果，我来提醒你</string>
+    <string name="empty_body">点击“刚种下”，我会算好什么时候浇水、什么时候收获。</string>
+    <string name="long_press_hint">如果是之前做的，长按按钮就能选择时间。</string>
+
+    <!-- Countdown ring -->
+    <string name="duration_hours">%1$d 小时</string>
+    <string name="duration_minutes">%1$d 分钟</string>
+    <string name="duration_hours_minutes">%1$d 小时 %2$d 分钟</string>
+    <string name="ring_until_ripe">后成熟</string>
+    <string name="ring_lossless">内无损</string>
+    <string name="ring_until_wither">后枯萎</string>
+    <string name="ring_withered">无法收获</string>
+    <string name="ring_withered_value">—</string>
+    <string name="ring_description">%1$s%2$s</string>
+    <string name="ring_description_withered">已枯萎：无法再收获</string>
+
+    <!-- Next action box -->
+    <string name="next_watering_label">下次浇水 · 第 %1$d/%2$d 次</string>
+    <string name="watering_n_of_m">第 %1$d/%2$d 次浇水</string>
+    <string name="watering_left_label">第 %1$d/%2$d 次浇水 · 还剩 %3$s</string>
+    <string name="watering_overdue_label">第 %1$d/%2$d 次浇水 · 已超时</string>
+    <string name="between_range">%1$s 至 %2$s</string>
+    <string name="water_between">请在 %1$s 至 %2$s 之间浇水</string>
+    <string name="water_before_time">请在 %1$s 前浇水</string>
+    <string name="water_before_date">请在 %1$s 前浇水</string>
+    <string name="water_now">马上浇水</string>
+    <string name="after_you_lose">超过后产量会减少</string>
+    <string name="after_you_must_wake">否则你得在休息时段浇水</string>
+    <string name="overdue_sub">截止时间是 %1$s：可能已经少了一些树果</string>
+    <string name="watering_label">浇水</string>
+    <string name="no_more_watering">不需要再浇水了</string>
+    <string name="ready_on">%1$s 成熟</string>
+    <string name="harvest_lossless_label">无损收获</string>
+    <string name="harvest_between">请在 %1$s 至 %2$s 之间收获</string>
+    <string name="last_hour_label">最后一小时无损</string>
+    <string name="harvest_before_time">请在 %1$s 前收获</string>
+    <string name="harvest_before_date">请在 %1$s 前收获</string>
+    <string name="losing_label">已经开始减产</string>
+    <string name="harvest_now">马上收获</string>
+    <string name="withers_at_time">%1$s 枯萎</string>
+    <string name="withers_on_date">%1$s 枯萎</string>
+    <string name="withered_label">已经枯萎</string>
+    <string name="withered_sub">清空此栏位后可以重新种植</string>
+
+    <!-- Drops -->
+    <string name="drops_description">水分 %1$d/5</string>
+    <string name="drops_count">%1$d/5</string>
+    <string name="drops_watering_lasts">这次浇水可维持到：%1$s</string>
+    <string name="drops_planting_lasts">种下后土壤可保持湿润到：%1$s</string>
+    <string name="drops_ripe">已经成熟，不需要再浇水。</string>
+    <string name="drops_withered">已经无法收获。</string>
+    <string name="yield_loss_likely">可能已经少了一些树果。</string>
+
+    <!-- Watering plan -->
+    <string name="plan_title_one">浇水计划 · 已完成 %1$d/%2$d</string>
+    <string name="plan_title_many">浇水计划 · 已完成 %1$d/%2$d</string>
+    <string name="plan_done_row">第 %1$d/%2$d 次浇水 · %3$s</string>
+    <string name="plan_window_row">第 %1$d/%2$d 次浇水 · %3$s – %4$s</string>
+    <string name="plan_estimated">%1$s（预计）</string>
+    <string name="plan_state_done">已完成</string>
+    <string name="plan_state_next">下一次</string>
+    <string name="expanded">已展开</string>
+    <string name="collapsed">已收起</string>
+
+    <!-- Buttons -->
+    <string name="action_water">刚浇完水</string>
+    <string name="action_plant">刚种下</string>
+    <string name="action_harvested">已收获</string>
+    <string name="action_clear">清空栏位</string>
+    <string name="action_other_time">选择其他时间</string>
+
+    <!-- Summary -->
+    <string name="summary_title">下一个提醒</string>
+    <string name="summary_window_opens">%1$s树果浇水（第 %2$d/%3$d 次）：%4$s</string>
+    <string name="summary_last_chance">%1$s树果最后浇水提醒：%2$s</string>
+    <string name="summary_ripe">%1$s树果成熟：%2$s</string>
+    <string name="summary_last_call">%1$s树果收获的最后一小时：%2$s</string>
+    <string name="summary_none">暂无待处理的提醒</string>
+    <string name="summary_now">现在：%1$s</string>
+    <string name="summary_now_item">%1$s – %2$s</string>
+    <string name="summary_all_quiet">暂时没有要做的事。</string>
+    <string name="summary_nothing_planted">种下树果，我来提醒你。</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_cancel">取消</string>
+    <string name="dialog_ok">知道了</string>
+    <string name="dialog_water_title">记录这次浇水？</string>
+    <string name="dialog_water_confirm">仍然浇水</string>
+    <string name="dialog_waterlogging">土壤水分还是 5/5：现在浇水会积水，少 1 颗树果。</string>
+    <string name="dialog_too_early">还没到时间：现在浇水，计划会从 %1$d 次变成 %2$d 次。</string>
+    <string name="dialog_no_more_needed">不需要再浇水了：上一次浇水已经能维持到成熟（%1$s）。</string>
+    <string name="dialog_rejected_title">未记录</string>
+    <string name="rejected_nothing_planted">此栏位还没有种植。请先点击“刚种下”。</string>
+    <string name="rejected_already_ripe">不需要浇水：已经成熟了。</string>
+    <string name="rejected_before_planting">这个时间早于种植时间（%1$s）。</string>
+    <string name="rejected_in_the_future">这个时间还没到。</string>
+    <string name="rejected_not_after_last">这个时间或之后已经记录过浇水（%1$s）。</string>
+    <string name="dialog_replant_title">重新种植？</string>
+    <string name="dialog_replant_body">此栏位已经种了 %1$s树果。继续的话，会删除这次种植。</string>
+    <string name="dialog_replant_confirm">种植</string>
+
+    <!-- Card menu (⋮): fix a mistake once the "Undo" of the snackbar is gone -->
+    <string name="card_menu_description">%1$s树果的更多选项</string>
+    <string name="menu_remove_watering">撤销上一次浇水</string>
+    <string name="menu_delete_planting">删除种植</string>
+    <string name="dialog_remove_watering_title">撤销上一次浇水？</string>
+    <string name="dialog_remove_watering_body">将撤销 %1$s树果在 %2$s 的浇水，就像没浇过一样。卡片、计划和提醒都会重新计算。</string>
+    <string name="dialog_remove_watering_confirm">撤销浇水</string>
+    <string name="dialog_delete_planting_title">删除这次种植？</string>
+    <string name="dialog_delete_planting_body_none">将删除 %1$s树果的种植（种于 %2$s）。此栏位会清空，相关提醒也会取消。</string>
+    <string name="dialog_delete_planting_body_one">将删除 %1$s树果的种植（种于 %2$s）及其 1 次浇水。此栏位会清空，相关提醒也会取消。</string>
+    <string name="dialog_delete_planting_body_many">将删除 %1$s树果的种植（种于 %2$s）及其 %3$d 次浇水。此栏位会清空，相关提醒也会取消。</string>
+    <string name="dialog_delete_planting_confirm">删除</string>
+    <string name="dialog_time_water">你是几点给 %1$s树果浇的水？</string>
+    <string name="dialog_time_plant">你是几点种下 %1$s树果的？</string>
+    <string name="dialog_time_note">如果选择的时间晚于现在，会算作昨天。</string>
+    <string name="dialog_time_save">保存</string>
+
+    <!-- Snackbars -->
+    <string name="undo">撤销</string>
+    <string name="msg_watered">已记录 %1$s树果的浇水。可维持到 %2$s</string>
+    <string name="msg_watered_late">已记录 %1$s树果的浇水。浇晚了：可能已经少了一些树果。</string>
+    <string name="msg_planted">已种下 %1$s树果。%2$s 成熟</string>
+    <string name="msg_cleared">已清空 %1$s栏位</string>
+    <string name="msg_watering_removed">已撤销 %1$s树果的上一次浇水</string>
+    <string name="msg_planting_deleted">已删除 %1$s树果的种植</string>
+    <string name="msg_future_time">这个时间还没到。</string>
+    <!-- Summary (quiet hours) -->
+    <string name="summary_before_sleep">想睡个懒觉？请在 %2$s 前给 %1$s树果浇水</string>
+
+    <!-- Quiet hours in the cards -->
+    <string name="quiet_range">%1$s 至 %2$s</string>
+    <string name="quiet_range_separator">" 或 "</string>
+    <string name="quiet_best_times">避开休息时段的浇水时间：%1$s。</string>
+    <string name="quiet_forced_now">这次浇水无法避开你的休息时段。</string>
+    <string name="quiet_forced_now_inside">你已经在休息时段内了：这次浇水无法调整。</string>
+    <string name="quiet_more_one">比最少多 1 次</string>
+    <string name="quiet_more_many">比最少多 %1$d 次</string>
+    <string name="quiet_saved_one">少在夜里浇 1 次水</string>
+    <string name="quiet_saved_many">少在夜里浇 %1$d 次水</string>
+    <string name="quiet_sleep_plan_none">不早起计划：共浇水 %1$d 次（%2$s），夜里一次也不用浇。</string>
+    <string name="quiet_sleep_plan_fewer">少早起计划：共浇水 %1$d 次（%2$s），%3$s。</string>
+    <string name="quiet_forced_later">第 %1$d/%2$d 次浇水会落在你的休息时段（约 %3$s）。</string>
+    <string name="quiet_alternative_one">不早起方案：在 %1$s 浇水，会多浇 1 次。</string>
+    <string name="quiet_alternative_many">不早起方案：在 %1$s 浇水，会多浇 %2$d 次。</string>
+    <string name="dialog_quiet_title">休息时段</string>
+    <string name="dialog_quiet_body">按最少浇水计划，%1$s树果的第 %2$d/%3$d 次浇水会落在你的休息时段（约 %4$s）。</string>
+    <string name="dialog_quiet_no_alternative">多浇几次也无法避开：到时我仍会提醒你。</string>
+    <string name="dialog_sleep_plan_body">为了避开你的休息时段，%1$s树果的浇水次数从 %2$d 次变为 %3$d 次。第一次浇水：%4$s。</string>
+    <string name="dialog_sleep_plan_body_fewer">为了少在休息时段浇水，%1$s树果的浇水次数从 %2$d 次变为 %3$d 次。第一次浇水：%4$s。</string>
+    <string name="dialog_sleep_plan_off_hint">如果只想按最少次数浇水，请在设置中关闭“多浇几次，不用早起”。</string>
+
+    <!-- Permission banners -->
+    <string name="banner_notifications">通知已关闭：你将收不到提醒。</string>
+    <string name="banner_alarms">Android 阻止了精确闹钟：提醒可能会延迟。</string>
+    <string name="banner_enable">开启</string>
+
+    <!-- Permissions screen -->
+    <string name="permissions_title">为了准时提醒你</string>
+    <string name="permissions_intro">即使关闭应用、锁屏，Bayario 也能提醒你。为此需要两项权限；所有数据都不会离开你的手机。</string>
+    <string name="permission_notifications">通知</string>
+    <string name="permission_notifications_why">用来提醒你什么时候浇水、什么时候收获。</string>
+    <string name="permission_alarms">精确闹钟</string>
+    <string name="permission_alarms_why">让提醒准时到达，而不是晚几分钟。你的 Android 通常已经默认开启。</string>
+    <string name="permission_battery">电池不受限制</string>
+    <string name="permission_battery_why">三星等手机建议开启：如果 Android 让 Bayario 休眠，部分提醒可能会丢失。</string>
+    <string name="permission_allow">允许</string>
+    <string name="permission_open_settings">打开设置</string>
+    <string name="permission_review">查看</string>
+    <string name="permission_fix">开启</string>
+    <string name="permission_granted">已开启</string>
+    <string name="permission_missing">未开启</string>
+    <string name="permissions_continue">继续</string>
+    <string name="permissions_later">暂不开启全部权限，继续</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="back">返回</string>
+    <string name="settings_quiet_title">休息时段</string>
+    <string name="settings_quiet_switch">这段时间我不想浇水</string>
+    <string name="settings_quiet_from">开始</string>
+    <string name="settings_quiet_to">结束</string>
+    <string name="settings_quiet_from_dialog">从几点开始不想浇水？</string>
+    <string name="settings_quiet_to_dialog">到几点为止不想浇水？</string>
+    <string name="settings_quiet_same">开始和结束时间相同：没有休息时段。</string>
+    <string name="settings_quiet_explanation">Bayario 会安排浇水时间，让每次浇水都不落在这个时段内，并把提醒移到时段之外。如果某次浇水无法避开，种植时会告诉你。</string>
+    <string name="settings_quiet_prefer_sleep">多浇几次，不用早起</string>
+    <string name="settings_quiet_prefer_sleep_on">必要时，Bayario 会在睡前多安排一次浇水，让你不用在这个时段浇水。卡片、计划和提醒都会按这个计划进行。</string>
+    <string name="settings_quiet_prefer_sleep_off">Bayario 始终按最少次数浇水，即使有一次落在这个时段内，并会告诉你不早起的方案。</string>
+    <string name="settings_warning_title">截止前的最后提醒</string>
+    <string name="settings_warning_explanation">在浇水截止前多少分钟提醒你。</string>
+    <string name="settings_theme_title">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+
+    <!-- Language (Android 13+ opens the per-app language screen) -->
+    <string name="settings_language_title">语言</string>
+    <string name="settings_language_explanation">Bayario 支持英语、西班牙语和中文。默认跟随手机语言，你也可以只为这个应用选择其他语言。</string>
+    <string name="settings_language_button">更改语言</string>
+    <string name="settings_test_title">测试提醒</string>
+    <string name="settings_test_now">立即测试</string>
+    <string name="settings_test_later">1 分钟后测试</string>
+    <string name="settings_test_explanation">“1 分钟后测试”使用真实的闹钟：关闭应用并锁屏，它也应该会准时到达。</string>
+    <string name="settings_test_scheduled">已安排测试：关闭应用并锁屏，1 分钟后会收到。</string>
+    <string name="settings_permissions_title">权限</string>
+
+    <!-- Notification channels -->
+    <string name="channel_watering">浇水</string>
+    <string name="channel_watering_description">可以浇水的时间，以及截止前的最后提醒。</string>
+    <string name="channel_harvest">收获</string>
+    <string name="channel_harvest_description">树果成熟的时间，以及收获的最后一小时。</string>
+
+    <!-- Notifications -->
+    <string name="at_time">%1$s</string>
+    <string name="at_date">%1$s</string>
+    <string name="notif_window_title">%1$s树果可以浇水了（第 %2$d/%3$d 次）</string>
+    <string name="notif_window_text">截止到 %1$s。</string>
+    <string name="notif_window_text_quiet">这次浇水落在你的休息时段。截止到 %1$s。</string>
+    <string name="notif_last_chance_title">最后提醒：给 %1$s树果浇水（第 %2$d/%3$d 次）</string>
+    <string name="notif_last_chance_text">还剩 %1$d 分钟：截止时间是 %2$s。</string>
+    <string name="notif_last_chance_sleep_title">睡前给 %1$s树果浇水（第 %2$d/%3$d 次）</string>
+    <string name="notif_last_chance_sleep_text">在 %1$s 前浇水，就不用在休息时段浇了。</string>
+    <string name="notif_last_chance_forced_title">马上给 %1$s树果浇水（第 %2$d/%3$d 次）</string>
+    <string name="notif_last_chance_forced_text">还剩 %1$d 分钟：截止时间是 %2$s。这次浇水无法移出你的休息时段。</string>
+    <string name="notif_before_sleep_title">想睡个懒觉？现在给 %1$s树果浇水</string>
+    <string name="notif_before_sleep_text_one">在 %1$s 前浇水，会多浇 1 次，但不会有浇水落在休息时段。</string>
+    <string name="notif_before_sleep_text_many">在 %1$s 前浇水，会多浇 %2$d 次，但不会有浇水落在休息时段。</string>
+    <string name="notif_ripe_title">%1$s树果成熟了！</string>
+    <string name="notif_ripe_text">请在 %1$s 前收获。</string>
+    <string name="notif_last_call_title">%1$s树果收获的最后一小时</string>
+    <string name="notif_last_call_text">从 %1$s 开始会减产；%2$s 起会枯萎。</string>
+    <string name="notif_last_call_sleep_title">睡前收获 %1$s树果</string>
+    <string name="notif_last_call_sleep_text">%1$s 后就不再是无损收获，那时你在休息时段。</string>
+    <string name="test_title">测试通知</string>
+    <string name="test_text">看到这条通知，说明 Bayario 的提醒正常。</string>
+    <string name="test_scheduled_title">定时测试</string>
+    <string name="test_scheduled_text">即使应用已关闭，它也准时到达：闹钟正常。</string>
+</resources>

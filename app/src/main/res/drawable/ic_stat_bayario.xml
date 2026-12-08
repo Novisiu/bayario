@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de notificación: silueta blanca -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M13.74,10.44A4,4 0 1,1 16.51,17.59A6.7,6.7 0 0,0 13.74,10.44Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4.4,16A5.6,5.6 0 1,0 15.6,16A5.6,5.6 0 1,0 4.4,16Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.25"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10.4,10.5C11,8.3 12.2,6.6 14,5.4M16,9.7C15.9,8 15.2,6.5 14,5.4" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5.2,2.2C5.2,2.2 2.7,4.97 2.7,6.6A2.5,2.5 0 0,0 7.7,6.6C7.7,4.97 5.2,2.2 5.2,2.2Z" />
+</vector>

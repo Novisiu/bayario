@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only in the debug build (Android Studio's ▶ Run): a different name, so it is easy
+         to tell apart from the real app installed with the release APK. -->
+    <string name="app_name" translatable="false">Bayario (debug)</string>
+</resources>

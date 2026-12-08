@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base window theme. Compose draws everything else; this only avoids a white
+         flash before the first frame. values-night/themes.xml has the dark variant. -->
+    <style name="Theme.Bayario" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bayario_background</item>
+    </style>
+
+    <!-- Splash screen (androidx.core:core-splashscreen). Used by MainActivity until
+         installSplashScreen() switches to postSplashScreenTheme. -->
+    <style name="Theme.Bayario.Starting" parent="Theme.SplashScreen.IconBackground">
+        <item name="windowSplashScreenBackground">@color/bayario_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/bayario_icon_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.Bayario</item>
+    </style>
+</resources>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Bayario</string>
+
+    <!-- Language of the texts in this file: "en" or "es". Also picks the language of
+         dates and berry names, so they always match the texts. -->
+    <string name="language_tag">en</string>
+
+    <!-- Groups -->
+    <string name="group_hours">%1$d h</string>
+    <string name="group_description">%1$s berries</string>
+    <string name="show_all_berries">See all berries (%1$d)</string>
+    <string name="hide_berries">Hide the berry list</string>
+
+    <!-- Status chips (always with icon and text) -->
+    <string name="status_empty">Not planted</string>
+    <string name="status_growing">Growing</string>
+    <string name="status_water_now">Water now</string>
+    <string name="status_urgent">Urgent</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_last_hour">Last hour</string>
+    <string name="status_withered">Withered</string>
+    <string name="status_state_description">Status: %1$s</string>
+
+    <!-- Empty section -->
+    <string name="empty_title">Plant something and I\'ll remind you</string>
+    <string name="empty_body">Tap “Just planted” and I\'ll work out when to water and when to harvest.</string>
+    <string name="long_press_hint">Long-press a button if you did it a while ago: you can set the time.</string>
+
+    <!-- Countdown ring -->
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="ring_until_ripe">until ripe</string>
+    <string name="ring_lossless">loss-free</string>
+    <string name="ring_until_wither">until they wither</string>
+    <string name="ring_withered">can\'t be harvested</string>
+    <string name="ring_withered_value">—</string>
+    <string name="ring_description">%1$s %2$s</string>
+    <string name="ring_description_withered">Withered: they can\'t be harvested anymore</string>
+
+    <!-- Next action box -->
+    <string name="next_watering_label">Next watering · %1$d of %2$d</string>
+    <string name="watering_n_of_m">Watering %1$d of %2$d</string>
+    <string name="watering_left_label">Watering %1$d of %2$d · %3$s left</string>
+    <string name="watering_overdue_label">Watering %1$d of %2$d · overdue</string>
+    <string name="between_range">Between %1$s and %2$s</string>
+    <string name="water_between">Water between %1$s and %2$s</string>
+    <string name="water_before_time">Water before %1$s</string>
+    <string name="water_before_date">Water before %1$s</string>
+    <string name="water_now">Water now</string>
+    <string name="after_you_lose">After that you lose yield</string>
+    <string name="after_you_must_wake">After that you\'d have to water during your quiet hours</string>
+    <string name="overdue_sub">The deadline was %1$s: you\'ll probably lose some berries</string>
+    <string name="watering_label">Watering</string>
+    <string name="no_more_watering">No more watering needed</string>
+    <string name="ready_on">Ready on %1$s</string>
+    <string name="harvest_lossless_label">Loss-free harvest</string>
+    <string name="harvest_between">Harvest between %1$s and %2$s</string>
+    <string name="last_hour_label">Last loss-free hour</string>
+    <string name="harvest_before_time">Harvest before %1$s</string>
+    <string name="harvest_before_date">Harvest before %1$s</string>
+    <string name="losing_label">Already losing berries</string>
+    <string name="harvest_now">Harvest now</string>
+    <string name="withers_at_time">They wither at %1$s</string>
+    <string name="withers_on_date">They wither on %1$s</string>
+    <string name="withered_label">They withered</string>
+    <string name="withered_sub">Clear the section to plant again</string>
+
+    <!-- Drops -->
+    <string name="drops_description">%1$d of 5 drops</string>
+    <string name="drops_count">%1$d/5</string>
+    <string name="drops_watering_lasts">This watering lasts until: %1$s</string>
+    <string name="drops_planting_lasts">After planting, the soil stays moist until: %1$s</string>
+    <string name="drops_ripe">Already ripe: they don\'t need water.</string>
+    <string name="drops_withered">They can\'t be harvested anymore.</string>
+    <string name="yield_loss_likely">You\'ve probably lost some berries.</string>
+
+    <!-- Watering plan -->
+    <string name="plan_title_one">Watering plan · %1$d of %2$d done</string>
+    <string name="plan_title_many">Watering plan · %1$d of %2$d done</string>
+    <string name="plan_done_row">Watering %1$d of %2$d · %3$s</string>
+    <string name="plan_window_row">Watering %1$d of %2$d · %3$s – %4$s</string>
+    <string name="plan_estimated">%1$s (estimated)</string>
+    <string name="plan_state_done">done</string>
+    <string name="plan_state_next">next</string>
+    <string name="expanded">Expanded</string>
+    <string name="collapsed">Collapsed</string>
+
+    <!-- Buttons -->
+    <string name="action_water">Just watered</string>
+    <string name="action_plant">Just planted</string>
+    <string name="action_harvested">Harvested</string>
+    <string name="action_clear">Clear section</string>
+    <string name="action_other_time">set another time</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Next alert</string>
+    <string name="summary_window_opens">Watering the %1$s berries (%2$d of %3$d): %4$s</string>
+    <string name="summary_last_chance">Last call to water the %1$s berries: %2$s</string>
+    <string name="summary_ripe">%1$s berries ready: %2$s</string>
+    <string name="summary_last_call">Last hour to harvest the %1$s berries: %2$s</string>
+    <string name="summary_none">No pending alerts</string>
+    <string name="summary_now">Now: %1$s</string>
+    <string name="summary_now_item">%1$s – %2$s</string>
+    <string name="summary_all_quiet">Nothing to do for now.</string>
+    <string name="summary_nothing_planted">Plant something and I\'ll remind you.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_ok">Got it</string>
+    <string name="dialog_water_title">Record the watering?</string>
+    <string name="dialog_water_confirm">Water anyway</string>
+    <string name="dialog_waterlogging">The soil still has 5 drops: if you water now, it floods and you lose 1 berry.</string>
+    <string name="dialog_too_early">It\'s not time yet: if you water now, the plan goes from %1$d to %2$d waterings.</string>
+    <string name="dialog_no_more_needed">No more watering needed: the last one already lasts until they ripen, on %1$s.</string>
+    <string name="dialog_rejected_title">Not recorded</string>
+    <string name="rejected_nothing_planted">Nothing is planted in this section. Tap “Just planted” first.</string>
+    <string name="rejected_already_ripe">No need to water: they\'re already ripe.</string>
+    <string name="rejected_before_planting">That time is before the planting (%1$s).</string>
+    <string name="rejected_in_the_future">That time hasn\'t come yet.</string>
+    <string name="rejected_not_after_last">There\'s already a watering recorded at that time or later (%1$s).</string>
+    <string name="dialog_replant_title">Plant again?</string>
+    <string name="dialog_replant_body">There are already %1$s berries in this section. If you continue, that planting is deleted.</string>
+    <string name="dialog_replant_confirm">Plant</string>
+
+    <!-- Card menu (⋮): fix a mistake once the "Undo" of the snackbar is gone -->
+    <string name="card_menu_description">More options for the %1$s berries</string>
+    <string name="menu_remove_watering">Remove last watering</string>
+    <string name="menu_delete_planting">Delete planting</string>
+    <string name="dialog_remove_watering_title">Remove the last watering?</string>
+    <string name="dialog_remove_watering_body">The watering of the %1$s berries on %2$s will be removed, as if you hadn\'t done it. The card, the plan and the alerts are recalculated without it.</string>
+    <string name="dialog_remove_watering_confirm">Remove watering</string>
+    <string name="dialog_delete_planting_title">Delete the planting?</string>
+    <string name="dialog_delete_planting_body_none">The planting of the %1$s berries (planted on %2$s) will be deleted. The section will be empty and its alerts cancelled.</string>
+    <string name="dialog_delete_planting_body_one">The planting of the %1$s berries (planted on %2$s) and its watering will be deleted. The section will be empty and its alerts cancelled.</string>
+    <string name="dialog_delete_planting_body_many">The planting of the %1$s berries (planted on %2$s) and its %3$d waterings will be deleted. The section will be empty and its alerts cancelled.</string>
+    <string name="dialog_delete_planting_confirm">Delete</string>
+    <string name="dialog_time_water">What time did you water the %1$s berries?</string>
+    <string name="dialog_time_plant">What time did you plant the %1$s berries?</string>
+    <string name="dialog_time_note">If you pick a time later than now, it counts as yesterday.</string>
+    <string name="dialog_time_save">Save</string>
+
+    <!-- Snackbars -->
+    <string name="undo">Undo</string>
+    <string name="msg_watered">Watering of the %1$s berries recorded. It lasts until %2$s</string>
+    <string name="msg_watered_late">Watering of the %1$s berries recorded. You were late: you\'ve probably lost some berries.</string>
+    <string name="msg_planted">%1$s berries planted. Ready on %2$s</string>
+    <string name="msg_cleared">%1$s section cleared</string>
+    <string name="msg_watering_removed">Last watering of the %1$s berries removed</string>
+    <string name="msg_planting_deleted">%1$s planting deleted</string>
+    <string name="msg_future_time">That time hasn\'t come yet.</string>
+    <!-- Summary (quiet hours) -->
+    <string name="summary_before_sleep">To sleep in, water the %1$s berries before %2$s</string>
+
+    <!-- Quiet hours in the cards -->
+    <string name="quiet_range">between %1$s and %2$s</string>
+    <string name="quiet_range_separator">" or "</string>
+    <string name="quiet_best_times">To keep your quiet hours free: %1$s.</string>
+    <string name="quiet_forced_now">This watering falls in your quiet hours no matter what.</string>
+    <string name="quiet_forced_now_inside">You\'re already in your quiet hours: this watering can\'t be moved.</string>
+    <string name="quiet_more_one">1 more than the minimum</string>
+    <string name="quiet_more_many">%1$d more than the minimum</string>
+    <string name="quiet_saved_one">you skip 1 night watering</string>
+    <string name="quiet_saved_many">you skip %1$d night waterings</string>
+    <string name="quiet_sleep_plan_none">Sleep-friendly plan: %1$d waterings in total (%2$s), none at night.</string>
+    <string name="quiet_sleep_plan_fewer">Sleep-friendlier plan: %1$d waterings in total (%2$s) and %3$s.</string>
+    <string name="quiet_forced_later">Watering %1$d of %2$d will fall in your quiet hours (around %3$s).</string>
+    <string name="quiet_alternative_one">Sleep-friendly option: water %1$s and you\'ll do 1 extra watering.</string>
+    <string name="quiet_alternative_many">Sleep-friendly option: water %1$s and you\'ll do %2$d extra waterings.</string>
+    <string name="dialog_quiet_title">Quiet hours</string>
+    <string name="dialog_quiet_body">With the minimum plan for the %1$s berries, watering %2$d of %3$d falls in your quiet hours (around %4$s).</string>
+    <string name="dialog_quiet_no_alternative">There\'s no way to avoid it by watering more often: I\'ll still remind you at that time.</string>
+    <string name="dialog_sleep_plan_body">To keep your quiet hours free, the %1$s berries go from %2$d to %3$d waterings. First watering %4$s.</string>
+    <string name="dialog_sleep_plan_body_fewer">To water less during your quiet hours, the %1$s berries go from %2$d to %3$d waterings. First watering %4$s.</string>
+    <string name="dialog_sleep_plan_off_hint">If you\'d rather do only the minimum waterings, turn off “Extra waterings so you can sleep in” in Settings.</string>
+
+    <!-- Permission banners -->
+    <string name="banner_notifications">Notifications are off: you won\'t get any alerts.</string>
+    <string name="banner_alarms">Android is blocking exact alarms: alerts may arrive late.</string>
+    <string name="banner_enable">Turn on</string>
+
+    <!-- Permissions screen -->
+    <string name="permissions_title">To remind you on time</string>
+    <string name="permissions_intro">Bayario reminds you even with the app closed and the phone locked. For that it needs two permissions; nothing leaves your phone.</string>
+    <string name="permission_notifications">Notifications</string>
+    <string name="permission_notifications_why">To tell you when to water and when to harvest.</string>
+    <string name="permission_alarms">Exact alarms</string>
+    <string name="permission_alarms_why">So the alert arrives right on time, not minutes later. On your Android it\'s usually already on.</string>
+    <string name="permission_battery">Unrestricted battery</string>
+    <string name="permission_battery_why">Recommended on Samsung: if Android puts Bayario to sleep, some alerts may be lost.</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="permission_review">Review</string>
+    <string name="permission_fix">Turn on</string>
+    <string name="permission_granted">On</string>
+    <string name="permission_missing">Off</string>
+    <string name="permissions_continue">Continue</string>
+    <string name="permissions_later">Continue without all permissions</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="back">Back</string>
+    <string name="settings_quiet_title">Quiet hours</string>
+    <string name="settings_quiet_switch">I\'d rather not water during these hours</string>
+    <string name="settings_quiet_from">From</string>
+    <string name="settings_quiet_to">To</string>
+    <string name="settings_quiet_from_dialog">From what time would you rather not water?</string>
+    <string name="settings_quiet_to_dialog">Until what time would you rather not water?</string>
+    <string name="settings_quiet_same">Start and end are the same time: there are no quiet hours.</string>
+    <string name="settings_quiet_explanation">Bayario looks for watering times so none falls in these hours, and moves the alerts out of them. If a watering can\'t avoid them, it tells you when you plant.</string>
+    <string name="settings_quiet_prefer_sleep">Extra waterings so you can sleep in</string>
+    <string name="settings_quiet_prefer_sleep_on">If needed, Bayario adds a watering before bed so you don\'t have to water during these hours. The card, the plan and the alerts follow that plan.</string>
+    <string name="settings_quiet_prefer_sleep_off">Bayario always does the minimum number of waterings, even if one falls in these hours, and shows you the sleep-friendly option.</string>
+    <string name="settings_warning_title">Last call before the deadline</string>
+    <string name="settings_warning_explanation">How many minutes before a watering\'s deadline Bayario reminds you.</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- Language (Android 13+ opens the per-app language screen) -->
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_explanation">Bayario speaks English, Spanish and Chinese. It follows your phone\'s language unless you choose another one for this app.</string>
+    <string name="settings_language_button">Change language</string>
+    <string name="settings_test_title">Test the alerts</string>
+    <string name="settings_test_now">Test now</string>
+    <string name="settings_test_later">Test in 1 minute</string>
+    <string name="settings_test_explanation">“Test in 1 minute” uses a real alarm: close the app and lock the phone, and it should still arrive.</string>
+    <string name="settings_test_scheduled">Test scheduled: close the app and lock the phone. It\'ll arrive in 1 minute.</string>
+    <string name="settings_permissions_title">Permissions</string>
+
+    <!-- Notification channels -->
+    <string name="channel_watering">Watering</string>
+    <string name="channel_watering_description">When you can water, and the last call before the deadline.</string>
+    <string name="channel_harvest">Harvest</string>
+    <string name="channel_harvest_description">When the berries are ripe, and the last hour to harvest them.</string>
+
+    <!-- Notifications -->
+    <string name="at_time">%1$s</string>
+    <string name="at_date">%1$s</string>
+    <string name="notif_window_title">You can water the %1$s berries now (watering %2$d of %3$d)</string>
+    <string name="notif_window_text">You have until %1$s.</string>
+    <string name="notif_window_text_quiet">This watering falls in your quiet hours. You have until %1$s.</string>
+    <string name="notif_last_chance_title">Last call: water the %1$s berries (watering %2$d of %3$d)</string>
+    <string name="notif_last_chance_text">%1$d min left: the deadline is %2$s.</string>
+    <string name="notif_last_chance_sleep_title">Water the %1$s berries before bed (watering %2$d of %3$d)</string>
+    <string name="notif_last_chance_sleep_text">If you water before %1$s, you won\'t have to during your quiet hours.</string>
+    <string name="notif_last_chance_forced_title">Water the %1$s berries now (watering %2$d of %3$d)</string>
+    <string name="notif_last_chance_forced_text">%1$d min left: the deadline is %2$s. This watering couldn\'t be moved out of your quiet hours.</string>
+    <string name="notif_before_sleep_title">Want to sleep in? Water the %1$s berries now</string>
+    <string name="notif_before_sleep_text_one">If you water before %1$s, you\'ll do 1 extra watering and none will fall in your quiet hours.</string>
+    <string name="notif_before_sleep_text_many">If you water before %1$s, you\'ll do %2$d extra waterings and none will fall in your quiet hours.</string>
+    <string name="notif_ripe_title">%1$s berries are ripe!</string>
+    <string name="notif_ripe_text">Harvest them before %1$s.</string>
+    <string name="notif_last_call_title">Last hour to harvest the %1$s berries</string>
+    <string name="notif_last_call_text">From %1$s you start losing berries; they wither from %2$s.</string>
+    <string name="notif_last_call_sleep_title">Harvest the %1$s berries before bed</string>
+    <string name="notif_last_call_sleep_text">They stop being loss-free at %1$s, during your quiet hours.</string>
+    <string name="test_title">Test notification</string>
+    <string name="test_text">If you can see this, Bayario\'s alerts work.</string>
+    <string name="test_scheduled_title">Scheduled test</string>
+    <string name="test_scheduled_text">It arrived on time even with the app closed: alarms work.</string>
+</resources>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Language of the texts in this file. Also picks the language of dates and berry names. -->
+    <string name="language_tag">es</string>
+
+    <!-- Groups -->
+    <string name="group_hours">%1$d h</string>
+    <string name="group_description">Bayas de %1$s</string>
+    <string name="show_all_berries">Ver todas las bayas (%1$d)</string>
+    <string name="hide_berries">Ocultar la lista de bayas</string>
+
+    <!-- Status chips (always with icon and text) -->
+    <string name="status_empty">Sin plantar</string>
+    <string name="status_growing">Creciendo</string>
+    <string name="status_water_now">Toca regar</string>
+    <string name="status_urgent">Urgente</string>
+    <string name="status_ready">Lista</string>
+    <string name="status_last_hour">Última hora</string>
+    <string name="status_withered">Marchitas</string>
+    <string name="status_state_description">Estado: %1$s</string>
+
+    <!-- Empty section -->
+    <string name="empty_title">Planta algo y te aviso</string>
+    <string name="empty_body">Pulsa «Acabo de plantar» y calculo cuándo regar y cuándo recoger.</string>
+    <string name="long_press_hint">Mantén pulsado un botón si lo hiciste hace un rato: podrás indicar la hora.</string>
+
+    <!-- Countdown ring -->
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="ring_until_ripe">para madurar</string>
+    <string name="ring_lossless">sin pérdida</string>
+    <string name="ring_until_wither">para marchitarse</string>
+    <string name="ring_withered">ya no se recogen</string>
+    <string name="ring_withered_value">—</string>
+    <string name="ring_description">Faltan %1$s %2$s</string>
+    <string name="ring_description_withered">Marchitas: ya no se pueden recoger</string>
+
+    <!-- Next action box -->
+    <string name="next_watering_label">Próximo riego · %1$d de %2$d</string>
+    <string name="watering_n_of_m">Riego %1$d de %2$d</string>
+    <string name="watering_left_label">Riego %1$d de %2$d · quedan %3$s</string>
+    <string name="watering_overdue_label">Riego %1$d de %2$d · fuera de plazo</string>
+    <string name="between_range">Entre %1$s y %2$s</string>
+    <string name="water_between">Riega entre %1$s y %2$s</string>
+    <string name="water_before_time">Riega antes de las %1$s</string>
+    <string name="water_before_date">Riega antes del %1$s</string>
+    <string name="water_now">Riega ya</string>
+    <string name="after_you_lose">Después pierdes rendimiento</string>
+    <string name="after_you_must_wake">Después tendrías que regar en tu horario de descanso</string>
+    <string name="overdue_sub">El límite era el %1$s: probablemente pierdas alguna baya</string>
+    <string name="watering_label">Riego</string>
+    <string name="no_more_watering">No hace falta regar más</string>
+    <string name="ready_on">Listas el %1$s</string>
+    <string name="harvest_lossless_label">Recogida sin pérdida</string>
+    <string name="harvest_between">Recoger entre %1$s y %2$s</string>
+    <string name="last_hour_label">Última hora sin pérdida</string>
+    <string name="harvest_before_time">Recoge antes de las %1$s</string>
+    <string name="harvest_before_date">Recoge antes del %1$s</string>
+    <string name="losing_label">Ya con pérdida</string>
+    <string name="harvest_now">Recoge ya</string>
+    <string name="withers_at_time">Se marchitan a las %1$s</string>
+    <string name="withers_on_date">Se marchitan el %1$s</string>
+    <string name="withered_label">Se marchitaron</string>
+    <string name="withered_sub">Vacía la sección para volver a plantar</string>
+
+    <!-- Drops -->
+    <string name="drops_description">%1$d de 5 gotas</string>
+    <string name="drops_count">%1$d/5</string>
+    <string name="drops_watering_lasts">Este riego te dura hasta: %1$s</string>
+    <string name="drops_planting_lasts">Al plantar, la tierra aguanta húmeda hasta: %1$s</string>
+    <string name="drops_ripe">Ya están maduras: no necesitan agua.</string>
+    <string name="drops_withered">Ya no se pueden recoger.</string>
+    <string name="yield_loss_likely">Probablemente hayas perdido alguna baya.</string>
+
+    <!-- Watering plan -->
+    <string name="plan_title_one">Plan de riego · %1$d de %2$d hecho</string>
+    <string name="plan_title_many">Plan de riego · %1$d de %2$d hechos</string>
+    <string name="plan_done_row">Riego %1$d de %2$d · %3$s</string>
+    <string name="plan_window_row">Riego %1$d de %2$d · %3$s – %4$s</string>
+    <string name="plan_estimated">%1$s (estimado)</string>
+    <string name="plan_state_done">hecho</string>
+    <string name="plan_state_next">el siguiente</string>
+    <string name="expanded">Desplegado</string>
+    <string name="collapsed">Plegado</string>
+
+    <!-- Buttons -->
+    <string name="action_water">Acabo de regar</string>
+    <string name="action_plant">Acabo de plantar</string>
+    <string name="action_harvested">Ya he recogido</string>
+    <string name="action_clear">Vaciar sección</string>
+    <string name="action_other_time">indicar otra hora</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Próximo aviso</string>
+    <string name="summary_window_opens">Riego de %1$s (%2$d de %3$d): %4$s</string>
+    <string name="summary_last_chance">Último aviso para regar las de %1$s: %2$s</string>
+    <string name="summary_ripe">Bayas de %1$s listas: %2$s</string>
+    <string name="summary_last_call">Última hora para recoger las de %1$s: %2$s</string>
+    <string name="summary_none">Sin avisos pendientes</string>
+    <string name="summary_now">Ahora: %1$s</string>
+    <string name="summary_now_item">%1$s %2$s</string>
+    <string name="summary_all_quiet">Nada que hacer por ahora.</string>
+    <string name="summary_nothing_planted">Planta algo y te aviso.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_ok">Entendido</string>
+    <string name="dialog_water_title">¿Registrar el riego?</string>
+    <string name="dialog_water_confirm">Regar igualmente</string>
+    <string name="dialog_waterlogging">Aún tienes 5 gotas: si riegas ahora, se encharca y pierdes 1 baya.</string>
+    <string name="dialog_too_early">Aún no toca: si riegas ahora, el plan pasa de %1$d a %2$d riegos.</string>
+    <string name="dialog_no_more_needed">No hace falta regar más: el último riego ya cubre hasta que maduren, el %1$s.</string>
+    <string name="dialog_rejected_title">No se ha registrado</string>
+    <string name="rejected_nothing_planted">No hay nada plantado en esta sección. Pulsa «Acabo de plantar» primero.</string>
+    <string name="rejected_already_ripe">No hace falta regar: ya están listas.</string>
+    <string name="rejected_before_planting">Esa hora es anterior a la plantación (%1$s).</string>
+    <string name="rejected_in_the_future">Esa hora todavía no ha llegado.</string>
+    <string name="rejected_not_after_last">Ya hay un riego registrado a esa hora o después (%1$s).</string>
+    <string name="dialog_replant_title">¿Plantar de nuevo?</string>
+    <string name="dialog_replant_body">Ya hay bayas de %1$s en esta sección. Si sigues, se borra esa plantación.</string>
+    <string name="dialog_replant_confirm">Plantar</string>
+
+    <!-- Card menu (⋮): fix a mistake once the "Deshacer" of the snackbar is gone -->
+    <string name="card_menu_description">Más opciones de las de %1$s</string>
+    <string name="menu_remove_watering">Quitar el último riego</string>
+    <string name="menu_delete_planting">Borrar plantación</string>
+    <string name="dialog_remove_watering_title">¿Quitar el último riego?</string>
+    <string name="dialog_remove_watering_body">Se quitará el riego de las de %1$s del %2$s, como si no lo hubieras hecho. La tarjeta, el plan y los avisos se vuelven a calcular sin él.</string>
+    <string name="dialog_remove_watering_confirm">Quitar riego</string>
+    <string name="dialog_delete_planting_title">¿Borrar la plantación?</string>
+    <string name="dialog_delete_planting_body_none">Se borrará la plantación de las de %1$s (plantadas el %2$s). La sección quedará vacía y se cancelarán sus avisos.</string>
+    <string name="dialog_delete_planting_body_one">Se borrará la plantación de las de %1$s (plantadas el %2$s) y su riego. La sección quedará vacía y se cancelarán sus avisos.</string>
+    <string name="dialog_delete_planting_body_many">Se borrará la plantación de las de %1$s (plantadas el %2$s) y sus %3$d riegos. La sección quedará vacía y se cancelarán sus avisos.</string>
+    <string name="dialog_delete_planting_confirm">Borrar</string>
+    <string name="dialog_time_water">¿A qué hora regaste las de %1$s?</string>
+    <string name="dialog_time_plant">¿A qué hora plantaste las de %1$s?</string>
+    <string name="dialog_time_note">Si eliges una hora posterior a la actual, cuenta como de ayer.</string>
+    <string name="dialog_time_save">Guardar</string>
+
+    <!-- Snackbars -->
+    <string name="undo">Deshacer</string>
+    <string name="msg_watered">Riego de %1$s registrado. Te dura hasta: %2$s</string>
+    <string name="msg_watered_late">Riego de %1$s registrado. Ibas tarde: probablemente hayas perdido alguna baya.</string>
+    <string name="msg_planted">Plantadas las de %1$s. Listas el %2$s</string>
+    <string name="msg_cleared">Sección de %1$s vaciada</string>
+    <string name="msg_watering_removed">Último riego de las de %1$s quitado</string>
+    <string name="msg_planting_deleted">Plantación de las de %1$s borrada</string>
+    <string name="msg_future_time">Esa hora todavía no ha llegado.</string>
+    <!-- Summary (quiet hours) -->
+    <string name="summary_before_sleep">Para no madrugar, riega las de %1$s antes del %2$s</string>
+
+    <!-- Quiet hours in the cards -->
+    <string name="quiet_range">entre %1$s y %2$s</string>
+    <string name="quiet_range_separator">" o "</string>
+    <string name="quiet_best_times">Para no regar en tu horario de descanso: %1$s.</string>
+    <string name="quiet_forced_now">Este riego cae en tu horario de descanso sin remedio.</string>
+    <string name="quiet_forced_now_inside">Ya estás dentro de tu horario de descanso: este riego no se puede mover.</string>
+    <string name="quiet_more_one">1 más que el mínimo</string>
+    <string name="quiet_more_many">%1$d más que el mínimo</string>
+    <string name="quiet_saved_one">te ahorras 1 riego de noche</string>
+    <string name="quiet_saved_many">te ahorras %1$d riegos de noche</string>
+    <string name="quiet_sleep_plan_none">Plan sin madrugar: %1$d riegos en total (%2$s), ninguno de noche.</string>
+    <string name="quiet_sleep_plan_fewer">Plan para madrugar menos: %1$d riegos en total (%2$s) y %3$s.</string>
+    <string name="quiet_forced_later">El riego %1$d de %2$d caerá en tu horario de descanso (hacia el %3$s).</string>
+    <string name="quiet_alternative_one">Alternativa sin madrugar: riega %1$s y harás 1 riego más.</string>
+    <string name="quiet_alternative_many">Alternativa sin madrugar: riega %1$s y harás %2$d riegos más.</string>
+    <string name="dialog_quiet_title">Horario de descanso</string>
+    <string name="dialog_quiet_body">Con el plan mínimo de las de %1$s, el riego %2$d de %3$d cae en tu horario de descanso (hacia el %4$s).</string>
+    <string name="dialog_quiet_no_alternative">No hay forma de evitarlo regando más veces: te avisaré igualmente a esa hora.</string>
+    <string name="dialog_sleep_plan_body">Para no regar en tu horario de descanso, las de %1$s pasan de %2$d a %3$d riegos. Primer riego %4$s.</string>
+    <string name="dialog_sleep_plan_body_fewer">Para regar menos veces en tu horario de descanso, las de %1$s pasan de %2$d a %3$d riegos. Primer riego %4$s.</string>
+    <string name="dialog_sleep_plan_off_hint">Si prefieres hacer solo los riegos mínimos, desactiva «Regar más veces para no madrugar» en Ajustes.</string>
+
+    <!-- Permission banners -->
+    <string name="banner_notifications">Las notificaciones están desactivadas: no recibirás avisos.</string>
+    <string name="banner_alarms">Android bloquea las alarmas exactas: los avisos pueden llegar tarde.</string>
+    <string name="banner_enable">Activar</string>
+
+    <!-- Permissions screen -->
+    <string name="permissions_title">Para avisarte a tiempo</string>
+    <string name="permissions_intro">Bayario te avisa con la app cerrada y el móvil bloqueado. Para eso necesita dos permisos; nada sale de tu móvil.</string>
+    <string name="permission_notifications">Notificaciones</string>
+    <string name="permission_notifications_why">Para avisarte de cuándo regar y de cuándo recoger.</string>
+    <string name="permission_alarms">Alarmas exactas</string>
+    <string name="permission_alarms_why">Para que el aviso llegue a la hora justa y no minutos después. En tu Android suele estar activado sin hacer nada.</string>
+    <string name="permission_battery">Sin restricciones de batería</string>
+    <string name="permission_battery_why">Recomendado en Samsung: si Android pone Bayario a dormir, algunos avisos pueden perderse.</string>
+    <string name="permission_allow">Permitir</string>
+    <string name="permission_open_settings">Abrir ajustes</string>
+    <string name="permission_review">Revisar</string>
+    <string name="permission_fix">Activar</string>
+    <string name="permission_granted">Activado</string>
+    <string name="permission_missing">Desactivado</string>
+    <string name="permissions_continue">Continuar</string>
+    <string name="permissions_later">Continuar sin todos los permisos</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="back">Volver</string>
+    <string name="settings_quiet_title">Horario de descanso</string>
+    <string name="settings_quiet_switch">Prefiero no regar en este horario</string>
+    <string name="settings_quiet_from">Desde</string>
+    <string name="settings_quiet_to">Hasta</string>
+    <string name="settings_quiet_from_dialog">¿Desde qué hora prefieres no regar?</string>
+    <string name="settings_quiet_to_dialog">¿Hasta qué hora prefieres no regar?</string>
+    <string name="settings_quiet_same">La hora de inicio y la de fin son iguales: no hay horario de descanso.</string>
+    <string name="settings_quiet_explanation">Bayario busca a qué hora regar para que ningún riego caiga en este horario y mueve los avisos fuera de la franja. Si algún riego cae dentro sin remedio, te lo dice al plantar.</string>
+    <string name="settings_quiet_prefer_sleep">Regar más veces para no madrugar</string>
+    <string name="settings_quiet_prefer_sleep_on">Si hace falta, Bayario añade algún riego antes de dormir para que no tengas que regar en este horario. La tarjeta, el plan y los avisos siguen ese plan.</string>
+    <string name="settings_quiet_prefer_sleep_off">Bayario hace siempre el mínimo de riegos, aunque alguno caiga en este horario, y te enseña la alternativa sin madrugar.</string>
+    <string name="settings_warning_title">Último aviso antes del límite</string>
+    <string name="settings_warning_explanation">Cuántos minutos antes de que se acabe el plazo de un riego te avisa Bayario.</string>
+    <string name="settings_theme_title">Tema</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+
+    <!-- Language (Android 13+ opens the per-app language screen) -->
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_language_explanation">Bayario está en inglés, español y chino. Usa el idioma del móvil, salvo que elijas otro solo para esta app.</string>
+    <string name="settings_language_button">Cambiar idioma</string>
+    <string name="settings_test_title">Probar los avisos</string>
+    <string name="settings_test_now">Probar ahora</string>
+    <string name="settings_test_later">Probar en 1 minuto</string>
+    <string name="settings_test_explanation">«Probar en 1 minuto» usa una alarma real: cierra la app y bloquea el móvil, y debería llegar igualmente.</string>
+    <string name="settings_test_scheduled">Prueba programada: cierra la app y bloquea el móvil. Llegará en 1 minuto.</string>
+    <string name="settings_permissions_title">Permisos</string>
+
+    <!-- Notification channels -->
+    <string name="channel_watering">Riegos</string>
+    <string name="channel_watering_description">Cuándo puedes regar y el último aviso antes del límite.</string>
+    <string name="channel_harvest">Cosecha</string>
+    <string name="channel_harvest_description">Cuándo están listas las bayas y la última hora para recogerlas.</string>
+
+    <!-- Notifications -->
+    <string name="at_time">las %1$s</string>
+    <string name="at_date">el %1$s</string>
+    <string name="notif_window_title">Ya puedes regar las bayas de %1$s (riego %2$d de %3$d)</string>
+    <string name="notif_window_text">Tienes hasta %1$s.</string>
+    <string name="notif_window_text_quiet">Este riego cae en tu horario de descanso. Tienes hasta %1$s.</string>
+    <string name="notif_last_chance_title">Último aviso: riega las de %1$s (riego %2$d de %3$d)</string>
+    <string name="notif_last_chance_text">Quedan %1$d min: el límite es a %2$s.</string>
+    <string name="notif_last_chance_sleep_title">Riega las de %1$s antes de dormir (riego %2$d de %3$d)</string>
+    <string name="notif_last_chance_sleep_text">Si riegas antes de %1$s, no tendrás que hacerlo en tu horario de descanso.</string>
+    <string name="notif_last_chance_forced_title">Riega ya las de %1$s (riego %2$d de %3$d)</string>
+    <string name="notif_last_chance_forced_text">Quedan %1$d min: el límite es a %2$s. Este riego no se podía sacar de tu horario de descanso.</string>
+    <string name="notif_before_sleep_title">¿Prefieres no madrugar? Riega ya las de %1$s</string>
+    <string name="notif_before_sleep_text_one">Si riegas antes de %1$s, harás 1 riego más y ninguno caerá en tu horario de descanso.</string>
+    <string name="notif_before_sleep_text_many">Si riegas antes de %1$s, harás %2$d riegos más y ninguno caerá en tu horario de descanso.</string>
+    <string name="notif_ripe_title">¡Bayas de %1$s listas!</string>
+    <string name="notif_ripe_text">Recógelas antes de %1$s.</string>
+    <string name="notif_last_call_title">Última hora para recoger las de %1$s</string>
+    <string name="notif_last_call_text">Desde %1$s empiezas a perder bayas; se marchitan a partir de %2$s.</string>
+    <string name="notif_last_call_sleep_title">Recoge las de %1$s antes de dormir</string>
+    <string name="notif_last_call_sleep_text">Dejan de estar sin pérdida a %1$s, dentro de tu horario de descanso.</string>
+    <string name="test_title">Notificación de prueba</string>
+    <string name="test_text">Si ves esto, los avisos de Bayario funcionan.</string>
+    <string name="test_scheduled_title">Prueba programada</string>
+    <string name="test_scheduled_text">Ha llegado a su hora aunque la app estuviera cerrada: las alarmas funcionan.</string>
+</resources>

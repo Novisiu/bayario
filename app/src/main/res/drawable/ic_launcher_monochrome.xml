@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de la app, capa monocroma para iconos temáticos (Android 13+) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54.38,46.73A12,12 0 1,1 64.85,67.66A19.2,19.2 0 0,0 54.38,46.73ZM64.61,51.98A2.4,1.5 -38 1,0 68.39,49.02A2.4,1.5 -38 1,0 64.61,51.98Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M29,64A17,17 0 1,0 63,64A17,17 0 1,0 29,64ZM36.19,59.59A4.2,2.6 -38 1,0 42.81,54.41A4.2,2.6 -38 1,0 36.19,59.59Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M47,47.2C48.5,41 51.5,36.5 56,33M61.5,44.2C61,39.5 59,35.6 56,33" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,33Q63.22,34.72 68.5,29.5Q61.28,27.78 56,33Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M36,26.5C36,26.5 29.5,34.77 29.5,39A6.5,6.5 0 0,0 42.5,39C42.5,34.77 36,26.5 36,26.5ZM32.58,39.76A1.3,2.3 20 1,0 35.02,40.64A1.3,2.3 20 1,0 32.58,39.76Z" />
+</vector>

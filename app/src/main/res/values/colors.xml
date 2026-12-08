@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window and splash background. values-night/colors.xml has the dark one. -->
+    <color name="bayario_background">#FFF4F6F8</color>
+    <!-- Background of the app icon, also used behind the icon on the splash screen. -->
+    <color name="bayario_icon_background">#FF0B3A52</color>
+</resources>

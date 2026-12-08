@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The three languages Bayario speaks. Android 13+ shows exactly these in
+     Settings → Apps → Bayario → Language. Each one carries its country on purpose: with a bare
+     "es" Android adds a country by itself and can show odd entries such as "Español (Francia)". -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en-US" />
+    <locale android:name="es-ES" />
+    <locale android:name="zh-CN" />
+</locale-config>
